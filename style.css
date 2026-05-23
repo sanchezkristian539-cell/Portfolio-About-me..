@@ -16,9 +16,11 @@ body {
 /* HEADER */
 .header {
   display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 15px;
-  padding: 20px;
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1e3a8a, #0f172a);
 }
 
 .header-text h1 {
@@ -122,25 +124,6 @@ ul li {
   margin-top: 10px;
 }
 
-/* GALLERY */
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: 15px;
-}
-
-.gallery img {
-  width: 100%;
-  border-radius: 12px;
-  transition: 0.4s;
-  filter: brightness(0.8);
-}
-
-.gallery img:hover {
-  transform: scale(1.08);
-  filter: brightness(1.1);
-  box-shadow: 0 0 15px #60a5fa;
-}
 
 /* CARDS EFFECT */
 section ul li {
